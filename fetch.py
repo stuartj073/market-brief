@@ -41,7 +41,7 @@ def summarise(df):
     }
 
 
-DATE = date(2026, 12, 15)
+date.today() - timedelta(days=1)
 
 today = summarise(get_prices(DATE))
 yesterday = summarise(get_prices(DATE - timedelta(days=1)))
